@@ -1,0 +1,6 @@
+/* Order matters: this is the original cascade order of the single-file CRM. */
+@import "./variables.css"; /* colour / logo tokens for light, dark and every theme */
+@import "./layout.css"; /* base page, app shell, side menu, board grid, mobile layout */
+@import "./components.css"; /* buttons, chat, panels, toolbars, inbox */
+@import "./dashboard.css"; /* KPI, badges, register, intent strips, composer */
+@import "./themes.css"; /* theme / tone / accent overrides (applied last) */
