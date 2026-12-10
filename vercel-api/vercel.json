@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/zadarma-webhook.js": { "maxDuration": 60 },
+    "api/webhooks/zadarma.js": { "maxDuration": 60 }
+  }
+}
