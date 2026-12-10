@@ -1,0 +1,20 @@
+{
+  "name": "akaal-crm",
+  "private": true,
+  "version": "12.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "check": "node scripts/check.mjs",
+    "sync:api-reference": "node scripts/check.mjs --api",
+    "format": "prettier --write \"src/**/*.{js,css}\""
+  },
+  "dependencies": {
+    "@vercel/functions": "^1.5.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "prettier": "^3.3.0"
+  }
+}
